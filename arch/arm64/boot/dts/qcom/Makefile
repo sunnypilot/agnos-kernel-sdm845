@@ -6,6 +6,9 @@ dtb-$(CONFIG_ARCH_SDM845) += comma_tizi.dtb
 dtb-$(CONFIG_ARCH_SDM845) += comma_mici.dtb
 dtb-$(CONFIG_ARCH_SDM845) += comma_ultimate_provisioning.dtb
 
+# only in the comma three image, see tici_pcie.config
+dtb-$(CONFIG_PCI_MSM) += comma_tici.dtb
+
 always		:= $(dtb-y)
 subdir-y	:= $(dts-dirs)
 clean-files	:= *.dtb
